@@ -33,6 +33,7 @@ do
 		-Djava.net.preferIPv6Addresses=true \
 		-Djava.net.preferIPv4Stack=false \
 		-Djdk.xml.maxGeneralEntitySizeLimit=0 \
+		-Djdk.xml.totalEntitySizeLimit=0 \
 		-jar agent.jar \
 		-jnlpUrl "https://${master}/computer/${agentname}/jenkins-agent.jnlp" \
 		-secret "${secret}"
