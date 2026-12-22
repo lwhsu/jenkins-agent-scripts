@@ -35,7 +35,9 @@ do
 		-Djdk.xml.maxGeneralEntitySizeLimit=0 \
 		-Djdk.xml.totalEntitySizeLimit=0 \
 		-jar agent.jar \
-		-jnlpUrl "https://${master}/computer/${agentname}/jenkins-agent.jnlp" \
-		-secret "${secret}"
+		-url "https://${master}/" \
+		-secret "${secret}" \
+		-name ${agentname} \
+		-webSocket
 	/bin/sleep 30
 done
